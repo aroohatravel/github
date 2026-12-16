@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="arooha-logo.webp" alt="Arooha Tours Logo" width="300">
+</p
 # Arooha Tours – Global Visa Services and International Travel Assistance
 
 Welcome to **Arooha Tours**, a UAE-based travel agency providing global visa assistance and international travel guidance. We help travellers explore visa options and prepare for their international journeys with the right travel information and support.
