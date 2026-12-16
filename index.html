@@ -5,9 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Arooha Tours | Travel & Visa Guides</title>
-
-  <meta name="description" content="Explore travel inspiration, visa guidance and destination guides from Arooha Tours.">
+  <title>Arooha Tours | Travel Blog</title>
 
   <style>
     * {
@@ -18,133 +16,116 @@
 
     body {
       font-family: Arial, sans-serif;
-      background: #f7f9fc;
+      background: #ffffff;
       color: #333;
       line-height: 1.6;
     }
 
     header {
-      background: #ffffff;
-      padding: 20px;
-      text-align: center;
+      padding: 22px 7%;
+      display: flex;
+      align-items: center;
+      gap: 18px;
       border-bottom: 1px solid #eeeeee;
     }
 
     header img {
-      width: 150px;
+      width: 85px;
       height: auto;
-      margin-bottom: 10px;
     }
 
-    header h1 {
-      color: #17365d;
-      font-size: 32px;
+    header h2 {
+      color: #173b5e;
+      font-size: 25px;
     }
 
-    header p {
+    .intro {
+      text-align: center;
+      padding: 55px 20px 35px;
+    }
+
+    .intro h1 {
+      color: #173b5e;
+      font-size: 36px;
+      margin-bottom: 12px;
+    }
+
+    .intro p {
+      max-width: 700px;
+      margin: auto;
       color: #666;
-      margin-top: 5px;
+      font-size: 16px;
     }
 
     .blog-section {
-      max-width: 1000px;
-      margin: 40px auto;
+      max-width: 950px;
+      margin: 20px auto 70px;
       padding: 0 20px;
     }
 
-    .blog-section > h2 {
-      text-align: center;
-      color: #17365d;
-      margin-bottom: 25px;
-      font-size: 27px;
-    }
-
-    .blog-card {
-      background: #ffffff;
-      border-radius: 10px;
-      padding: 25px;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
-      text-align: center;
-    }
-
-    .blog-card img {
+    .blog img {
       width: 100%;
-      max-width: 750px;
-      height: auto;
+      height: 380px;
+      object-fit: cover;
+      display: block;
       border-radius: 8px;
-      margin-bottom: 20px;
     }
 
-    .blog-card h3 {
-      color: #17365d;
-      font-size: 23px;
-      margin-bottom: 12px;
+    .category {
+      display: inline-block;
+      margin-top: 17px;
+      color: #b47b27;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
     }
 
-    .blog-card p {
-      color: #555;
-      margin-bottom: 20px;
+    .blog h2 {
+      color: #173b5e;
+      font-size: 26px;
+      line-height: 1.4;
+      margin: 8px 0 12px;
+    }
+
+    .blog p {
+      color: #666;
+      font-size: 16px;
+      margin-bottom: 15px;
     }
 
     .read-more {
-      display: inline-block;
-      background: #17365d;
-      color: #ffffff;
-      padding: 11px 25px;
+      color: #b47b27;
+      font-weight: bold;
       text-decoration: none;
-      border-radius: 5px;
     }
 
     .read-more:hover {
-      background: #24558a;
-    }
-
-     .welcome {
-      text-align: center;
-      padding: 45px 20px;
-      background: #eaf2f8;
-    }
-
-    .welcome h2 {
-      color: #17365d;
-      font-size: 27px;
-      margin-bottom: 12px;
-    }
-
-    .welcome p {
-      max-width: 750px;
-      margin: auto;
-    }
-
-    .website-link {
-      text-align: center;
-      margin: 35px 20px;
-    }
-
-    .website-link a {
-      color: #17365d;
-      font-weight: bold;
+      text-decoration: underline;
     }
 
     footer {
-      background: #17365d;
-      color: #ffffff;
+      background: #173b5e;
+      color: white;
       text-align: center;
-      padding: 18px;
-      margin-top: 40px;
+      padding: 25px 15px;
     }
 
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 25px;
+    footer a {
+      color: white;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .intro h1 {
+        font-size: 28px;
       }
 
-      .welcome h2 {
-        font-size: 23px;
+      .blog img {
+        height: auto;
       }
 
-      .blog-card h3 {
-        font-size: 20px;
+      .blog h2 {
+        font-size: 21px;
       }
     }
   </style>
@@ -154,58 +135,54 @@
 
   <header>
     <img src="logo.jpg" alt="Arooha Tours Logo">
-
-    <h1>Arooha Tours Travel Blog</h1>
-
-    <p>Travel Inspiration, Visa Guidance & Destination Guides</p>
+    <h2>Arooha Tours</h2>
   </header>
 
-  <section class="blog-section">
+  <section class="intro">
+    <h1>Travel & Visa Blogs</h1>
+    <p>
+      Explore useful travel guides, visa information, document
+      preparation tips and helpful advice for your next journey.
+    </p>
+  </section>
 
-    <h2>Our Latest Travel Guide</h2>
+  <main class="blog-section">
 
-    <div class="blog-card">
+    <div class="blog">
 
       <img
         src="czech-republic-travel-visa-requirements-from-dubai.jpg"
-        alt="Czech Republic Travel and Visa Requirements from Dubai"
+        alt="Czech Republic travel and visa requirements from Dubai"
       >
 
-      <h3>
+      <span class="category">CZECH REPUBLIC TRAVEL</span>
+
+      <h2>
         A Practical Guide to Organising Czech Republic Travel
         and Visa Requirements from Dubai
-      </h3>
+      </h2>
 
       <p>
-        Explore useful information about Czech Republic visa
-        requirements, travel documents, destinations and
-        holiday preparation from Dubai.
+        Explore important travel preparations, visa requirements
+        and useful guidance for planning your Czech Republic trip
+        from Dubai.
       </p>
 
       <a class="read-more" href="czech-republic-travel.html">
-        Read More
+        Read More →
       </a>
 
     </div>
-  </section>
-<section class="welcome">
-    <h2>Welcome to Arooha Tours</h2>
 
-    <p>
-      Discover helpful travel information, visa guidance and
-      destination tips for your international journeys.
-    </p>
-
-  <div class="website-link">
-    Visit our official website:
-    <a href="https://www.aroohatours.com/" target="_blank">
-      Arooha Tours
-    </a>
-  </div>
-  </section>
+  </main>
 
   <footer>
-    <p>© 2026 Arooha Tours. All rights reserved.</p>
+    <p>© 2026 Arooha Tours. All Rights Reserved.</p>
+    <p>
+      <a href="https://www.aroohatours.com/" target="_blank">
+        Visit Arooha Tours Website
+      </a>
+    </p>
   </footer>
 
 </body>
