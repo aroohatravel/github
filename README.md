@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="arooha-logo.webp" alt="Arooha Tours Logo" width="300">
+  <img src="logo.jpg" alt="Arooha Tours Logo" width="300">
 </p
 # Arooha Tours – Global Visa Services and International Travel Assistance
 
