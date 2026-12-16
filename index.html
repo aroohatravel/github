@@ -4,60 +4,210 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Arooha Tours | Travel & Visa Guides</title>
-  <meta name="description" content="Explore travel guides, visa information and international travel tips from Arooha Tours, UAE.">
+
+  <meta name="description" content="Explore travel inspiration, visa guidance and destination guides from Arooha Tours.">
+
   <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
     body {
       font-family: Arial, sans-serif;
-      margin: 0;
-      background: #f5faf9;
-      color: #263238;
-      line-height: 1.7;
+      background: #f7f9fc;
+      color: #333;
+      line-height: 1.6;
     }
+
     header {
-      background: #079eaa;
-      color: white;
+      background: #ffffff;
+      padding: 20px;
       text-align: center;
-      padding: 35px 20px;
+      border-bottom: 1px solid #eeeeee;
     }
-    header img { width: 180px; }
-    main {
-      max-width: 850px;
-      margin: 35px auto;
-      padding: 25px;
-      background: white;
+
+    header img {
+      width: 150px;
+      height: auto;
+      margin-bottom: 10px;
+    }
+
+    header h1 {
+      color: #17365d;
+      font-size: 32px;
+    }
+
+    header p {
+      color: #666;
+      margin-top: 5px;
+    }
+
+    .welcome {
+      text-align: center;
+      padding: 45px 20px;
+      background: #eaf2f8;
+    }
+
+    .welcome h2 {
+      color: #17365d;
+      font-size: 27px;
+      margin-bottom: 12px;
+    }
+
+    .welcome p {
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .blog-section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .blog-section > h2 {
+      text-align: center;
+      color: #17365d;
+      margin-bottom: 25px;
+      font-size: 27px;
+    }
+
+    .blog-card {
+      background: #ffffff;
       border-radius: 10px;
-    }
-    a { color: #079eaa; }
-    footer {
-      text-align: center;
       padding: 25px;
-      background: #e5f3f2;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .blog-card img {
+      width: 100%;
+      max-width: 750px;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .blog-card h3 {
+      color: #17365d;
+      font-size: 23px;
+      margin-bottom: 12px;
+    }
+
+    .blog-card p {
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .read-more {
+      display: inline-block;
+      background: #17365d;
+      color: #ffffff;
+      padding: 11px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .read-more:hover {
+      background: #24558a;
+    }
+
+    .website-link {
+      text-align: center;
+      margin: 35px 20px;
+    }
+
+    .website-link a {
+      color: #17365d;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #17365d;
+      color: #ffffff;
+      text-align: center;
+      padding: 18px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 25px;
+      }
+
+      .welcome h2 {
+        font-size: 23px;
+      }
+
+      .blog-card h3 {
+        font-size: 20px;
+      }
     }
   </style>
 </head>
+
 <body>
+
   <header>
     <img src="logo.jpg" alt="Arooha Tours Logo">
+
     <h1>Arooha Tours Travel Blog</h1>
+
     <p>Travel Inspiration, Visa Guidance & Destination Guides</p>
   </header>
 
-  <main>
+  <section class="welcome">
     <h2>Welcome to Arooha Tours</h2>
-    <p>Discover helpful travel information, visa guidance
-    and destination tips for your international journeys.</p>
+
+    <p>
+      Discover helpful travel information, visa guidance and
+      destination tips for your international journeys.
+    </p>
+  </section>
+
+  <section class="blog-section">
 
     <h2>Our Latest Travel Guide</h2>
-    <h3>A Practical Guide to Organising Czech Republic Travel and Visa Requirements from Dubai</h3>
-    <p>Coming soon! Our detailed guide will help travellers
-    prepare for their Czech Republic journey from Dubai.</p>
 
-    <p><a href="https://www.aroohatours.com/">Visit Arooha Tours</a></p>
-  </main>
+    <div class="blog-card">
+
+      <img
+        src="czech-republic-travel-visa-requirements-from-dubai.jpg"
+        alt="Czech Republic Travel and Visa Requirements from Dubai"
+      >
+
+      <h3>
+        A Practical Guide to Organising Czech Republic Travel
+        and Visa Requirements from Dubai
+      </h3>
+
+      <p>
+        Explore useful information about Czech Republic visa
+        requirements, travel documents, destinations and
+        holiday preparation from Dubai.
+      </p>
+
+      <a class="read-more" href="czech-republic-travel.html">
+        Read More
+      </a>
+
+    </div>
+  </section>
+
+  <div class="website-link">
+    Visit our official website:
+    <a href="https://www.aroohatours.com/" target="_blank">
+      Arooha Tours
+    </a>
+  </div>
 
   <footer>
-    © 2026 Arooha Tours. All rights reserved.
+    <p>© 2026 Arooha Tours. All rights reserved.</p>
   </footer>
+
 </body>
 </html>
