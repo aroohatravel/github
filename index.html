@@ -41,60 +41,79 @@
 
     .intro {
       text-align: center;
-      padding: 55px 20px 35px;
+      padding: 45px 20px 30px;
     }
 
     .intro h1 {
       color: #173b5e;
-      font-size: 36px;
-      margin-bottom: 12px;
+      font-size: 34px;
+      margin-bottom: 10px;
     }
 
     .intro p {
       max-width: 700px;
       margin: auto;
       color: #666;
-      font-size: 16px;
+      font-size: 15px;
     }
 
     .blog-section {
-      max-width: 950px;
-      margin: 20px auto 70px;
-      padding: 0 20px;
+      max-width: 1100px;
+      margin: 25px auto 70px;
+      padding: 0 25px;
     }
 
-    .blog img {
+    .blog-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      align-items: flex-start;
+    }
+
+    .blog-card {
+      width: 310px;
+      min-height: 430px;
+      border: 1px solid #e8e8e8;
+      border-radius: 9px;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    }
+
+    .blog-card img {
       width: 100%;
-      height: 380px;
+      height: 205px;
       object-fit: cover;
       display: block;
-      border-radius: 8px;
+    }
+
+    .blog-content {
+      padding: 20px;
     }
 
     .category {
-      display: inline-block;
-      margin-top: 17px;
       color: #b47b27;
-      font-size: 12px;
+      font-size: 11px;
       font-weight: bold;
       letter-spacing: 1px;
     }
 
-    .blog h2 {
+    .blog-content h2 {
       color: #173b5e;
-      font-size: 26px;
+      font-size: 19px;
       line-height: 1.4;
-      margin: 8px 0 12px;
+      margin: 10px 0 12px;
     }
 
-    .blog p {
+    .blog-content p {
       color: #666;
-      font-size: 16px;
-      margin-bottom: 15px;
+      font-size: 14px;
+      margin-bottom: 18px;
     }
 
     .read-more {
       color: #b47b27;
+      font-size: 14px;
       font-weight: bold;
       text-decoration: none;
     }
@@ -116,16 +135,17 @@
     }
 
     @media (max-width: 768px) {
+      .blog-list {
+        justify-content: center;
+      }
+
+      .blog-card {
+        width: 100%;
+        max-width: 360px;
+      }
+
       .intro h1 {
         font-size: 28px;
-      }
-
-      .blog img {
-        height: auto;
-      }
-
-      .blog h2 {
-        font-size: 21px;
       }
     }
   </style>
@@ -148,29 +168,37 @@
 
   <main class="blog-section">
 
-    <div class="blog">
+    <div class="blog-list">
 
-      <img
-        src="czech-republic-travel-visa-requirements-from-dubai.jpg"
-        alt="Czech Republic travel and visa requirements from Dubai"
-      >
+      <!-- FIRST BLOG CARD -->
+      <article class="blog-card">
 
-      <span class="category">CZECH REPUBLIC TRAVEL</span>
+        <img
+          src="czech-republic-travel-visa-requirements-from-dubai.jpg"
+          alt="Czech Republic travel and visa requirements from Dubai"
+        >
 
-      <h2>
-        A Practical Guide to Organising Czech Republic Travel
-        and Visa Requirements from Dubai
-      </h2>
+        <div class="blog-content">
 
-      <p>
-        Explore important travel preparations, visa requirements
-        and useful guidance for planning your Czech Republic trip
-        from Dubai.
-      </p>
+          <span class="category">CZECH REPUBLIC TRAVEL</span>
 
-      <a class="read-more" href="czech-republic-travel.html">
-        Read More →
-      </a>
+          <h2>
+            A Practical Guide to Organising Czech Republic Travel
+            and Visa Requirements from Dubai
+          </h2>
+
+          <p>
+            Explore important travel preparations, visa requirements
+            and useful guidance for planning your Czech Republic trip
+            from Dubai.
+          </p>
+
+          <a class="read-more" href="czech-republic-travel.html">
+            Read More →
+          </a>
+
+        </div>
+      </article>
 
     </div>
 
